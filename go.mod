@@ -1,6 +1,6 @@
 module github.com/Qabudhaim/device-agent
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/bytedance/gopkg v0.1.3 // indirect
