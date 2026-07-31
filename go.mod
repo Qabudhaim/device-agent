@@ -1,4 +1,4 @@
-module device-agent
+module github.com/Qabudhaim/device-agent
 
 go 1.20
 
